@@ -1,3 +1,10 @@
+## [1.0.4](https://github.com/drp-safe/supplier-safety-form/compare/v1.0.3...v1.0.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* CVE des dépendances Go du backend ([30ca41b](https://github.com/drp-safe/supplier-safety-form/commit/30ca41b95142268e924889e6fb565fdf8992c8b9))
+
 ## [1.0.3](https://github.com/drp-safe/supplier-safety-form/compare/v1.0.2...v1.0.3) (2026-12-16)
 
 
