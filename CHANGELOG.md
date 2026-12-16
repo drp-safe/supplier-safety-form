@@ -1,3 +1,10 @@
+## [1.0.3](https://github.com/drp-safe/supplier-safety-form/compare/v1.0.2...v1.0.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* image d'exécution alpine 3.20 → 3.25 ([70c54bc](https://github.com/drp-safe/supplier-safety-form/commit/70c54bcc9f7d6f456ccda29b1897eef6c4cb5f53))
+
 ## [1.0.2](https://github.com/drp-safe/supplier-safety-form/compare/v1.0.1...v1.0.2) (2026-11-11)
 
 
